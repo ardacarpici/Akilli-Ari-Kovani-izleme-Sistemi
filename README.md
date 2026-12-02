@@ -47,14 +47,14 @@ Gereksinim: JDK 17 veya üzeri.
 
 Uygulama katmanlı yapıdadır. Arayüz katmanı veritabanına doğrudan erişmez; her istek servis katmanından geçer.
 
-| Paket | İçerik | Sorumlu rol |
+| Paket | İçerik | Sorumlu |
 |---|---|---|
 | `model` | Kullanıcı ve sensör hiyerarşileri, `Kovan`, `Olcum`, `Alarm`, `Bakim`, enum'lar | Ortak |
-| `istisna` | Projeye özel istisna sınıfları | Algoritma Geliştiricisi |
-| `veritabani` | Bağlantı, tablo oluşturma, DAO sınıfları | Veri Tabanı Yöneticisi |
-| `servis` | `KuralMotoru`, `IzlemeServisi`, `Zamanlayici`, `Dogrulayici`, `KovanServisi`, `KullaniciServisi` | Algoritma Geliştiricisi |
-| `arayuz` | Swing ekranları, kartlar, formlar, grafik | Arayüz Tasarımcısı |
-| `src/test` | JUnit testleri | Test ve Dokümantasyon |
+| `istisna` | Projeye özel istisna sınıfları | Ortak |
+| `veritabani` | Bağlantı, tablo oluşturma, DAO sınıfları | Ali Jiyan Aydar |
+| `servis` | `KuralMotoru`, `IzlemeServisi`, `Zamanlayici`, `Dogrulayici`, `KovanServisi`, `KullaniciServisi` | Ardacan Çarpıcı |
+| `arayuz` | Swing ekranları, kartlar, formlar, grafik | Ardacan Çarpıcı |
+| `src/test` | JUnit testleri | Ali Jiyan Aydar |
 
 ### Nesne yönelimli ilkeler kodda nerede?
 
@@ -83,6 +83,12 @@ Uygulama katmanlı yapıdadır. Arayüz katmanı veritabanına doğrudan erişme
 
 Diyagramların kaynakları `docs/diyagramlar/*.mmd` dosyalarındadır (Mermaid).
 
+### Arayüz taslakları
+
+Dört ana ekranın tel kafes (wireframe) taslakları ve tasarım notları:
+
+![Arayüz taslakları](docs/diyagramlar/gui-taslak.png)
+
 ## İş Kuralları
 
 Saatlik kurallar her ölçüm turunda, günlük kurallar ise simülasyon saati 08:00 olduğunda çalışır.
@@ -107,7 +113,7 @@ Ek kurallar:
 - Bir arıcının aynı adda iki kovanı olamaz.
 - Arıcı başkasının kovanında işlem yapamaz.
 
-> Eşik değerleri örnek amaçlıdır; raporda arıcılık kaynaklarıyla doğrulanmalıdır.
+> Sıcaklık eşikleri, bal arısı kolonilerinin kuluçka alanını 32–36 °C aralığında tuttuğunu gösteren çalışmalara dayanır ([Stabentheiner vd., 2021](https://pubmed.ncbi.nlm.nih.gov/33598719/)). Kışlık bal ihtiyacı iklime göre yaklaşık 20–60 kg arasında değişir ([Wikifarmer](https://wikifarmer.com/library/tr/article/bal-arilarinin-kisa-giris-ve-kislatma-hazirliklari)). Ağırlık sensörü sandık, çerçeve ve arılar dahil toplam ağırlığı ölçtüğü için ağırlık eşikleri basitleştirilmiş örnek değerlerdir.
 
 ## Hata Yönetimi
 
@@ -149,13 +155,13 @@ Testlerde sınır değerler de denenir: tam 36,0 °C alarm üretmez, 36,1 °C ü
 
 | Ad Soyad | Rol | Sorumlu olduğu bölüm |
 |---|---|---|
-| Ardacan Çarpıcı | Proje Yöneticisi  | `servis` |
-| Ali Jiyan Aydar| Veri Tabanı Yöneticisi , Test ve Sunum| `veritabani`, ER diyagramı |
+| Ardacan Çarpıcı | Proje Yöneticisi, Algoritma ve Arayüz Geliştirme | `servis`, `arayuz` |
+| Ali Jiyan Aydar | Veri Tabanı Yöneticisi, Test ve Sunum | `veritabani`, ER diyagramı, birim testleri |
 
 
 ## Bağlantılar
 
-- LinkedIn paylaşımı: (https://lnkd.in/p/d_vwdw-d)
+- LinkedIn paylaşımı: [lnkd.in/p/d_vwdw-d](https://lnkd.in/p/d_vwdw-d)
 
 ## Yapay Zekâ Kullanımı
 
