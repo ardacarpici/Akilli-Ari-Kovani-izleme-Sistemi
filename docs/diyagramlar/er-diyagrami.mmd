@@ -1,0 +1,52 @@
+erDiagram
+    KULLANICI ||--o{ KOVAN : "sahibidir"
+    KULLANICI ||--o{ BAKIM : "yapar"
+    KOVAN ||--|{ SENSOR : "içerir"
+    KOVAN ||--o{ ALARM : "üretir"
+    KOVAN ||--o{ BAKIM : "kaydı tutulur"
+    SENSOR ||--o{ OLCUM : "kaydeder"
+
+    KULLANICI {
+        int id PK
+        text kullanici_adi UK
+        text sifre_hash "SHA-256"
+        text ad_soyad
+        text rol "ARICI veya YONETICI"
+    }
+    KOVAN {
+        int id PK
+        text ad
+        text konum
+        int arici_id FK
+        text kurulum_tarihi
+        text durum "NORMAL, UYARI, KRITIK"
+    }
+    SENSOR {
+        int id PK
+        int kovan_id FK
+        text tur "SICAKLIK, NEM, AGIRLIK"
+    }
+    OLCUM {
+        int id PK
+        int sensor_id FK
+        real deger
+        text zaman
+    }
+    ALARM {
+        int id PK
+        int kovan_id FK
+        text tur
+        text seviye "BILGI, UYARI, KRITIK"
+        text mesaj
+        text zaman
+        int okundu
+    }
+    BAKIM {
+        int id PK
+        int kovan_id FK
+        int kullanici_id FK
+        text tarih
+        int cerceve_sayisi
+        int ana_ari_goruldu
+        text aciklama
+    }
