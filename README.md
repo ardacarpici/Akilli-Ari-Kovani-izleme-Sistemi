@@ -149,10 +149,9 @@ Testlerde sınır değerler de denenir: tam 36,0 °C alarm üretmez, 36,1 °C ü
 
 | Ad Soyad | Rol | Sorumlu olduğu bölüm |
 |---|---|---|
-| _(doldurun)_ | Arayüz Tasarımcısı | `arayuz` |
-| _(doldurun)_ | Veri Tabanı Yöneticisi | `veritabani`, ER diyagramı |
-| _(doldurun)_ | Algoritma Geliştiricisi | `servis`, `istisna` |
-| _(doldurun)_ | Test ve Dokümantasyon | `src/test`, rapor, sunum |
+| Ardacan Çarpıcı | Proje Yöneticisi  | `coder` |
+| Ali Jiyan Aydar| Veri Tabanı Yöneticisi , Slayt Tasarımı| `veritabani`, ER diyagramı |
+
 
 ## Bağlantılar
 
