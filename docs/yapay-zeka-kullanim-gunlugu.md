@@ -10,10 +10,10 @@ Bu günlük, değerlendirme rubriğinin III. maddesi ("Üretken Yapay Zekâ ve G
 
 | Tarih | Kim | Ne yapıldı |
 |---|---|---|
-| [25.11.2026] | Ardacan | Proje yönergesinin okunması ve proje fikri üzerine düşünülmesi |
-| [26.11.2026] | Ali Jiyan | Arıcılık ve IoT konusunda ön araştırma |
-| [25.11.2026] | Ardacan | Fikrin öğretim görevlisine onaylatılması |
-| [27.11.2026] | Ali Jiyan | GUI ekran taslaklarının çizilmesi |
+| [gg.aa.2026] | [Ad] | Proje yönergesinin okunması ve proje fikri üzerine düşünülmesi |
+| [gg.aa.2026] | [Ad] | [Örnek: Arıcılık ve IoT konusunda ön araştırma] |
+| [gg.aa.2026] | [Ad] | [Örnek: Fikrin öğretim görevlisine onaylatılması] |
+| [gg.aa.2026] | [Ad] | [Örnek: GUI ekran taslaklarının çizilmesi] |
 
 ## 2. Yapay zekâ kullanım kayıtları
 
@@ -32,7 +32,7 @@ Bu günlük, değerlendirme rubriğinin III. maddesi ("Üretken Yapay Zekâ ve G
 | 11 | 03.12.2026 | Dokümantasyon | Claude | Örnek rapor ve öğretim görevlisinin rapor şablonu verilerek: "Aynı şekilde benim projeme göre tasarla, projeyi 2 kişi yaptık." | Şablonun biçimi korunarak 12 sayfalık rapor hazırlandı. Eşik değerleri için kaynak bulundu: kuluçka alanı sıcaklığı 32–36 °C (Stabentheiner vd., 2021), kışlık bal ihtiyacı 20–60 kg (Wikifarmer). | Rapor Word'de düzenlendi: ekip tablosu iki kişiye indirildi, bir ekran görüntüsü değiştirildi. [Diğer düzenlemeleri yazın] |
 | 12 | 03.12.2026 | Dokümantasyon | Claude | "Yapay zekâ kullanım günlüğünü sen yaz." | Bu günlüğün taslağı hazırlandı. | [Ekip kontrol edip tamamladı] |
 | 13 | [gg.aa.2026] | Sunum | [Gamma / Canva] | [İstem özeti] | [Sonuç] | [Değişiklikleriniz] |
-| 14 | [gg.aa.2026] | Tasarım | [Canva] | [Örnek: GUI taslağı veya logo] | [Sonuç] | [Değişiklikleriniz] |
+| 14 | 03.12.2026 | Tasarım | Claude | "GUI prototip taslağını sen yap." | Giriş, ana ekran, kovan formu ve kovan detayı için tel kafes (wireframe) taslakları çizildi; tasarım kararları mavi notlarla gösterildi (`docs/diyagramlar/gui-taslak.png`). | Taslak rapora (Şekil 5) eklendi. [Ekibin incelemesi ve değişiklikleri] |
 
 ## 3. Ekibin başlangıç koduna eklediği geliştirmeler
 
