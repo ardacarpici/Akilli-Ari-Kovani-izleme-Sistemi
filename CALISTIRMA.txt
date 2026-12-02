@@ -1,0 +1,12 @@
+AKILLI ARI KOVANI İZLEME SİSTEMİ - ÇALIŞTIRMA
+
+Gereksinim: Java 17 veya üzeri
+
+Çalıştırma:
+- AkilliAriKovani.jar dosyasına çift tıklayın
+- ya da terminalde: java -jar AkilliAriKovani.jar
+
+Deneme hesapları:
+- Yönetici: admin / admin123
+- Arıcı:    ahmet / arici123
+
