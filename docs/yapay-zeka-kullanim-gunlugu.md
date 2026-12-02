@@ -37,20 +37,14 @@ Bu günlük, değerlendirme rubriğinin III. maddesi ("Üretken Yapay Zekâ ve G
 | 19 | 03.12.2026 | Kontrol ve düzeltme | Claude | "Dosyanın güncel hali, eksik hata varsa söyle." | Proje klasörü okunarak incelendi: testlerin geçtiği ve jar'ın doğru olduğu doğrulandı; README'de isim ve rol tutarsızlıkları bulundu. | Ardacan Çarpıcı soyadını ve proje yöneticisi rolünü doğruladı; README buna göre güncellendi. |
 | 20 | [gg.aa.2026] | Sunum | [Gamma / Canva] | [İstem özeti] | [Sonuç] | [Değişiklikleriniz] |
 
-## 3. Ekibin başlangıç koduna eklediği geliştirmeler
 
-| Tarih | Kim | Geliştirme | GitHub commit bağlantısı |
-|---|---|---|---|
-| [gg.aa.2026] | Ardacan Çarpıcı | [Yaptığınız geliştirme] | [bağlantı] |
-| [gg.aa.2026] | Ali Jiyan Aydar | [Yaptığınız geliştirme] | [bağlantı] |
-
-## 4. Bilinçli kullanım ilkeleri
+## 3. Bilinçli kullanım ilkeleri
 
 - Yapay zekânın ürettiği kod çalıştırılmış ve 55 birim testiyle doğrulanmıştır.
 - Her ekip üyesi sorumlu olduğu paketteki kodu okuyup açıklayabilecek şekilde çalışmıştır.
 - Yapay zekânın verdiği alan bilgileri (örneğin arıcılık eşik değerleri) bilimsel ve uzman kaynaklarla karşılaştırılmıştır.
 
-## 5. Kanıtlar
+## 4. Kanıtlar
 
 Yapay zekâ konuşmalarından alınan ekran görüntüleri `docs/yapay-zeka-ekran-goruntuleri/` klasöründedir:
 
