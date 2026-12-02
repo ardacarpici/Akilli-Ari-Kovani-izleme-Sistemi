@@ -11,9 +11,9 @@ Bu günlük, değerlendirme rubriğinin III. maddesi ("Üretken Yapay Zekâ ve G
 | Tarih | Kim | Ne yapıldı |
 |---|---|---|
 | [25.11.2026] | Ardacan | Proje yönergesinin okunması ve proje fikri üzerine düşünülmesi |
-| [26.11.2026] | Ali Jiyan | [Örnek: Arıcılık ve IoT konusunda ön araştırma] |
-| [25.11.2026] | Ardacan | [Örnek: Fikrin öğretim görevlisine onaylatılması] |
-| [27.11.2026] | Ali Jiyan | [Örnek: GUI ekran taslaklarının çizilmesi] |
+| [26.11.2026] | Ali Jiyan | Arıcılık ve IoT konusunda ön araştırma |
+| [25.11.2026] | Ardacan | Fikrin öğretim görevlisine onaylatılması |
+| [27.11.2026] | Ali Jiyan | GUI ekran taslaklarının çizilmesi |
 
 ## 2. Yapay zekâ kullanım kayıtları
 
