@@ -10,3 +10,5 @@ Deneme hesapları:
 - Yönetici: admin / admin123
 - Arıcı:    ahmet / arici123
 
+github bağlantısı : https://github.com/ardacarpici/Akilli-Ari-Kovani-izleme-Sistemi
+
